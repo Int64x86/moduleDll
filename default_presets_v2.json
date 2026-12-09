@@ -207,6 +207,17 @@
           "sec-ch-ua-full-version-list: \"Chromium\";v=\"158.0.8127.108\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.108\"",
           "sec-ch-ua-full-version: \"158.0.8127.108\""
         ]
+      },
+      "chrome159_win10": {
+        "http2_stream_weight": 256,
+        "http_headers": [
+          "sec-ch-ua: \"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        ],
+        "client_hints": [
+          "sec-ch-ua-full-version-list: \"Google Chrome\";v=\"159.0.8154.59\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.59\"",
+          "sec-ch-ua-full-version: \"159.0.8154.59\""
+        ]
       }
     }
   },
@@ -374,5 +385,115 @@
       "accept-encoding: gzip",
       "user-agent: okhttp/3.14.9"
     ]
+  },
+  "firefox162_win10": {
+    "httpversion": "2",
+    "ssl_version": "1.2",
+    "ssl_version_max": "1.3",
+    "ciphers": "TLS_AES_128_GCM_SHA256,TLS_CHACHA20_POLY1305_SHA256,TLS_AES_256_GCM_SHA384,ECDHE-ECDSA-AES128-GCM-SHA256,ECDHE-RSA-AES128-GCM-SHA256,ECDHE-ECDSA-CHACHA20-POLY1305,ECDHE-RSA-CHACHA20-POLY1305,ECDHE-ECDSA-AES256-GCM-SHA384,ECDHE-RSA-AES256-GCM-SHA384,ECDHE-RSA-AES128-SHA,ECDHE-RSA-AES256-SHA,AES128-GCM-SHA256,AES256-GCM-SHA384,AES128-SHA,AES256-SHA",
+    "curves": "X25519MLKEM768:X25519:P-256:P-384:P-521",
+    "sig_hash_algs": "ecdsa_secp256r1_sha256,ecdsa_secp384r1_sha384,ecdsa_secp521r1_sha512,rsa_pss_rsae_sha256,rsa_pss_rsae_sha384,rsa_pss_rsae_sha512,rsa_pkcs1_sha256,rsa_pkcs1_sha384,rsa_pkcs1_sha512,ecdsa_sha1,rsa_pkcs1_sha1",
+    "ech": "attempt",
+    "ech_grease_size": 100,
+    "alpn": true,
+    "alps": false,
+    "tls_use_new_alps_codepoint": false,
+    "cert_compression": "zlib,brotli,zstd",
+    "tls_grease": false,
+    "tls_renegotiation_info": true,
+    "tls_status_request": true,
+    "tls_session_ticket": true,
+    "tls_no_session_tiket_reuse": true,
+    "tls_permute_extensions": false,
+    "tls_signed_cert_timestamps": true,
+    "tls_extended_master_secret": true,
+    "tls_extension_order": "0-23-65281-10-11-35-16-5-34-18-51-43-13-45-28-27-65037",
+    "tls_delegated_credentials": "ecdsa_secp256r1_sha256:ecdsa_secp384r1_sha384:ecdsa_secp521r1_sha512:ecdsa_sha1",
+    "tls_record_size_limit": 16385,
+    "tls_key_shares_limit": 3,
+    "ja4_hash": {
+      "initial": "t13d1517h2_8daaf6152771_82ffa734ce1b",
+      "reused": "t13d1516h2_8daaf6152771_f26bcd3ec72f"
+    },
+    "http2_pseudo_headers_order": "mpas",
+    "http2_settings": "1:65536;2:0;4:131072;5:16384",
+    "http2_window_update": 12517377,
+    "http2_no_priority": false,
+    "http2_stream_weight": 42,
+    "http2_stream_exclusive": 0,
+    "http2_hash": "87a68d774464f75f8b88395030c79a80",
+    "split_cookies": true,
+    "http2_hpack_encoder": "firefox",
+    "http2_next_stream_id": 3,
+    "http2_wait_peer_settings": true,
+    "http_headers": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+      "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "Accept-Language: en-US,en;q=0.9",
+      "Accept-Encoding: gzip, deflate, br, zstd",
+      "Connection: keep-alive",
+      "Upgrade-Insecure-Requests: 1",
+      "Sec-Fetch-Dest: document",
+      "Sec-Fetch-Mode: navigate",
+      "Sec-Fetch-Site: none",
+      "Priority: u=0"
+    ],
+    "sec_fetch_mode_header_order": {
+      "navigate": [
+        "User-Agent",
+        "Accept",
+        "Accept-Language",
+        "Accept-Encoding",
+        "Referer",
+        "Connection",
+        "Cookie",
+        "Upgrade-Insecure-Requests",
+        "Sec-Fetch-Dest",
+        "Sec-Fetch-Mode",
+        "Sec-Fetch-Site",
+        "Priority"
+      ],
+      "other": [
+        "User-Agent",
+        "Accept",
+        "Accept-Language",
+        "Accept-Encoding",
+        "Referer",
+        "Content-Type",
+        "#custom#",
+        "Content-Length",
+        "Origin",
+        "Connection",
+        "Cookie",
+        "Sec-Fetch-Dest",
+        "Sec-Fetch-Mode",
+        "Sec-Fetch-Site",
+        "Pragma",
+        "Cache-Control"
+      ]
+    },
+    "http3": {
+      "ciphers": "TLS_AES_128_GCM_SHA256,TLS_CHACHA20_POLY1305_SHA256,TLS_AES_256_GCM_SHA384",
+      "sig_hash_algs": "ecdsa_secp256r1_sha256,ecdsa_secp384r1_sha384,ecdsa_secp521r1_sha512,ecdsa_sha1,rsa_pss_rsae_sha256,rsa_pss_rsae_sha384,rsa_pss_rsae_sha512,rsa_pkcs1_sha256,rsa_pkcs1_sha384,rsa_pkcs1_sha512,rsa_pkcs1_sha1",
+      "cert_compression": "zlib,zstd,brotli",
+      "tls_session_ticket": false,
+      "tls_no_session_tiket_reuse": false,
+      "tls_permute_extensions": true,
+      "tls_signed_cert_timestamps": false,
+      "tls_extension_order": null,
+      "ja4_hash": "q13d0315h3_55b375c5d22e_dc5437974b47",
+      "split_cookies": false,
+      "h3_hash": "1efe46fa59a1c4d95ecc6e0b1b91aa99",
+      "http3_frame_grease": true,
+      "http3_frame_order": "SETTINGS,GREASE,PRIORITY_UPDATE,HEADERS",
+      "http3_priority_update": "u=0, i",
+      "http3_pseudo_headers_order": "msap",
+      "http3_settings": "1:65536;7:20;727725890:0;16765559:1;51:1;8:1",
+      "http3_permute_settings": false,
+      "quic_use_0rtt": true,
+      "quic_initial_packet_parameters": "packer_impl:neqo;udp_payload_size:1252;packet_number:1-255;packet_number_length:1;dcid_length:8-20;scid_length:3-4",
+      "quic_transport_parameters": "1:30000;4:25165824;5:12582912;6:1048576;7:1048576;8:100;9:100;11:20;14:8;15:AUTO;17:1@GREASE,1798521807,1;29;GREASE;32:65535",
+      "quic_permute_transport_parameters": false
+    }
   }
 }
